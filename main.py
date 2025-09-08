@@ -76,5 +76,5 @@ def get_menu(email, password, stu_id, in_id, day):
         return {"status_code": r.status_code, "text": r.text}
 
 
-result = get_menu("S24CSEU1157@bennett.edu.in", "Bhvym@2006", "66b1e80c18c0d2eb51071338", "663474b11dd0e9412a1f793f", "THU")
+result = get_menu()
 print(result)
